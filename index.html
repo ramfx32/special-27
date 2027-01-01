@@ -1,0 +1,1128 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex" />
+<meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet" />
+<meta name="referrer" content="no-referrer" />
+<meta name="theme-color" content="#08020b" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="mobile-web-app-capable" content="yes" />
+<title>✨</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500;1,600&family=Noto+Serif+Tamil:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+:root {
+--bg-void: #07010a;
+--rose-glow: #ff477e;
+--pink-soft: #ffa3c2;
+--gold-warm: #ffda8f;
+--text-main: #fff8fa;
+--text-muted: rgba(255, 226, 238, 0.78);
+}
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+-webkit-tap-highlight-color: transparent;
+-webkit-user-select: none;
+user-select: none;
+-webkit-touch-callout: none;
+}
+html, body {
+width: 100%;
+height: 100%;
+overflow: hidden;
+background: var(--bg-void);
+color: var(--text-main);
+font-family: 'Plus Jakarta Sans', 'Noto Serif Tamil', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+@media print {
+body { display: none !important; }
+}
+img {
+-webkit-user-drag: none;
+user-drag: none;
+pointer-events: none;
+}
+.ambient-aura {
+position: fixed;
+inset: 0;
+z-index: 0;
+pointer-events: none;
+background:
+radial-gradient(circle at 50% 22%, rgba(255, 65, 118, 0.20) 0%, transparent 54%),
+radial-gradient(circle at 16% 78%, rgba(218, 38, 94, 0.16) 0%, transparent 50%),
+radial-gradient(circle at 84% 70%, rgba(255, 200, 118, 0.12) 0%, transparent 48%),
+radial-gradient(ellipse at 50% 50%, #1d0618 0%, #0d020d 58%, #050106 100%);
+animation: auraBreath 7s ease-in-out infinite alternate;
+}
+@keyframes auraBreath {
+0% { opacity: 0.9; transform: scale(1); }
+100% { opacity: 1; transform: scale(1.03); }
+}
+#photo-ambient {
+position: fixed;
+inset: -12%;
+z-index: 0;
+background-size: cover;
+background-position: center;
+filter: blur(40px) brightness(0.34) saturate(1.18);
+opacity: 0;
+pointer-events: none;
+transition: opacity 0.95s ease, filter 2s ease;
+}
+#photo-ambient.visible { opacity: 0.78; }
+#photo-ambient.clear-mode {
+filter: blur(34px) brightness(0.48) saturate(1.15);
+opacity: 0.85;
+}
+#hearts-canvas {
+position: fixed;
+inset: 0;
+width: 100%;
+height: 100%;
+z-index: 1;
+pointer-events: none;
+}
+#hearts-fg-canvas {
+position: fixed;
+inset: 0;
+width: 100%;
+height: 100%;
+z-index: 5;
+pointer-events: none;
+}
+.stage {
+position: fixed;
+inset: 0;
+z-index: 2;
+display: flex;
+align-items: center;
+justify-content: center;
+padding: max(16px, env(safe-area-inset-top)) 16px max(16px, env(safe-area-inset-bottom));
+opacity: 0;
+visibility: hidden;
+transition: opacity 0.85s ease, visibility 0.85s ease;
+}
+.stage.active {
+opacity: 1;
+visibility: visible;
+}
+.entry-stage {
+cursor: pointer;
+}
+.entry-card {
+position: relative;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+text-align: center;
+padding: 40px 30px 34px;
+width: 100%;
+max-width: 340px;
+border-radius: 30px;
+background: rgba(24, 6, 22, 0.56);
+border: 1px solid rgba(255, 145, 185, 0.28);
+backdrop-filter: blur(22px);
+-webkit-backdrop-filter: blur(22px);
+box-shadow:
+0 24px 70px rgba(0, 0, 0, 0.72),
+0 0 65px rgba(255, 62, 118, 0.22),
+inset 0 1px 0 rgba(255, 225, 238, 0.16);
+transition: transform 0.25s ease;
+}
+.entry-card:active {
+transform: scale(0.97);
+}
+.heart-ring {
+position: relative;
+width: 94px;
+height: 94px;
+margin-bottom: 22px;
+display: grid;
+place-items: center;
+}
+.heart-ring::before,
+.heart-ring::after {
+content: '';
+position: absolute;
+inset: 0;
+border-radius: 50%;
+border: 1px solid rgba(255, 112, 156, 0.42);
+animation: ringPulse 2.4s ease-out infinite;
+}
+.heart-ring::after {
+animation-delay: 1.2s;
+}
+@keyframes ringPulse {
+0% { transform: scale(0.85); opacity: 0.85; }
+100% { transform: scale(1.65); opacity: 0; }
+}
+.heart-emblem {
+width: 76px;
+height: 76px;
+display: grid;
+place-items: center;
+border-radius: 50%;
+background: radial-gradient(circle, rgba(255, 77, 126, 0.34) 0%, rgba(255, 77, 126, 0.06) 72%);
+box-shadow: 0 0 38px rgba(255, 68, 122, 0.48);
+animation: heartbeat 1.4s ease-in-out infinite;
+}
+.heart-emblem svg {
+width: 36px;
+height: 36px;
+fill: url(#heartGrad);
+filter: drop-shadow(0 0 12px rgba(255, 77, 126, 0.9));
+}
+@keyframes heartbeat {
+0%, 100% { transform: scale(1); }
+14% { transform: scale(1.14); }
+28% { transform: scale(1); }
+42% { transform: scale(1.09); }
+70% { transform: scale(1); }
+}
+.entry-btn {
+width: 100%;
+height: 52px;
+border: none;
+border-radius: 999px;
+background: linear-gradient(135deg, #ff4078 0%, #dc2462 55%, #b81a56 100%);
+color: #fff;
+font-family: 'Cormorant Garamond', Georgia, serif;
+font-style: italic;
+font-size: 23px;
+font-weight: 600;
+letter-spacing: 0.8px;
+cursor: pointer;
+box-shadow:
+0 12px 32px rgba(255, 56, 114, 0.42),
+0 0 24px rgba(255, 110, 158, 0.3),
+inset 0 1px 0 rgba(255, 255, 255, 0.3);
+transition: transform 0.2s ease, opacity 0.2s ease;
+}
+.entry-btn:disabled {
+opacity: 0.7;
+cursor: wait;
+}
+.entry-hint {
+margin-top: 12px;
+font-size: 12.5px;
+letter-spacing: 0.4px;
+color: var(--text-muted);
+}
+.slides-stage {
+padding: 0;
+background: transparent;
+}
+.top-progress {
+position: fixed;
+top: max(14px, env(safe-area-inset-top));
+left: 50%;
+transform: translateX(-50%);
+width: min(360px, calc(100% - 36px));
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 7px;
+z-index: 6;
+opacity: 0;
+transition: opacity 0.6s ease;
+pointer-events: none;
+}
+.top-progress.visible { opacity: 1; }
+.prog-seg {
+height: 2.5px;
+border-radius: 999px;
+background: rgba(255, 220, 232, 0.22);
+overflow: hidden;
+}
+.prog-fill {
+width: 0%;
+height: 100%;
+border-radius: 999px;
+background: linear-gradient(90deg, #ff7aa8, #ffd88a);
+box-shadow: 0 0 10px rgba(255, 130, 170, 0.85);
+}
+.prog-seg.done .prog-fill {
+width: 100%;
+transition: none;
+}
+.prog-seg.running .prog-fill {
+width: 100%;
+transition: width var(--slide-dur, 4300ms) linear;
+}
+.slide-shell {
+position: relative;
+z-index: 3;
+width: 100%;
+height: 100%;
+max-width: 540px;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+padding: max(40px, env(safe-area-inset-top)) 18px max(34px, env(safe-area-inset-bottom));
+gap: 22px;
+}
+.photo-frame {
+position: relative;
+display: inline-flex;
+align-items: center;
+justify-content: center;
+max-width: 100%;
+max-height: calc(100dvh - 175px);
+border-radius: 24px;
+overflow: hidden;
+background: rgba(12, 3, 12, 0.35);
+border: 1px solid rgba(255, 175, 204, 0.30);
+box-shadow:
+0 28px 75px rgba(0, 0, 0, 0.78),
+0 0 60px rgba(255, 77, 126, 0.26),
+0 0 22px rgba(255, 210, 140, 0.14);
+opacity: 0;
+transform: scale(0.96);
+transition: opacity 0.85s ease, transform 0.95s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.photo-frame.show {
+opacity: 1;
+transform: scale(1);
+}
+.photo-frame img {
+display: block;
+width: auto;
+height: auto;
+max-width: min(92vw, 480px);
+max-height: calc(100dvh - 178px);
+object-fit: contain;
+transform: scale(1);
+transition: transform 4.6s ease-out;
+}
+.photo-frame.kenburns img {
+transform: scale(1.06);
+}
+.photo-vignette {
+position: absolute;
+inset: 0;
+pointer-events: none;
+background:
+radial-gradient(circle at 50% 50%, transparent 62%, rgba(10, 2, 10, 0.44) 100%),
+linear-gradient(to top, rgba(10, 2, 10, 0.40) 0%, transparent 24%);
+}
+.slide-caption {
+font-family: 'Cormorant Garamond', Georgia, serif;
+font-style: italic;
+font-weight: 600;
+font-size: clamp(30px, 7.2vw, 42px);
+line-height: 1.2;
+letter-spacing: 0.7px;
+text-align: center;
+color: #fff7fa;
+text-shadow:
+0 2px 18px rgba(0, 0, 0, 0.88),
+0 0 28px rgba(255, 92, 142, 0.78),
+0 0 48px rgba(255, 210, 140, 0.38);
+opacity: 0;
+transform: translateY(14px);
+transition: opacity 0.9s ease 0.25s, transform 0.9s ease 0.25s;
+}
+.slide-caption.show {
+opacity: 1;
+transform: translateY(0);
+}
+.finale-stage {
+padding: 0;
+overflow: hidden;
+}
+.finale-photo-wrap {
+position: absolute;
+inset: 0;
+z-index: 1;
+display: flex;
+align-items: center;
+justify-content: center;
+padding: max(18px, env(safe-area-inset-top)) 14px max(22px, env(safe-area-inset-bottom));
+opacity: 0.40;
+filter: blur(2px) brightness(0.86) saturate(1.06);
+transform: scale(1.03);
+transition:
+opacity 2.4s ease,
+filter 2.4s ease,
+transform 2.8s cubic-bezier(0.22, 1, 0.36, 1);
+pointer-events: none;
+}
+.finale-photo-wrap.clear-reveal {
+opacity: 1;
+filter: blur(0px) brightness(1.03) contrast(1.02);
+transform: scale(1);
+}
+.finale-photo-wrap img {
+max-width: 100%;
+max-height: 100%;
+width: auto;
+height: auto;
+object-fit: contain;
+border-radius: 22px;
+box-shadow:
+0 24px 80px rgba(0, 0, 0, 0.72),
+0 0 60px rgba(255, 165, 120, 0.25);
+}
+.finale-scrim {
+position: absolute;
+inset: 0;
+z-index: 2;
+pointer-events: none;
+background:
+radial-gradient(circle at 50% 50%, rgba(18, 4, 16, 0.40) 0%, rgba(8, 2, 10, 0.72) 100%);
+opacity: 1;
+transition: opacity 2.2s ease;
+}
+.finale-scrim.hidden-scrim { opacity: 0; }
+.credits-viewport {
+position: relative;
+z-index: 4;
+width: 100%;
+max-width: 680px;
+height: 100%;
+padding: 0 22px;
+overflow: hidden;
+-webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 14%, #000 86%, transparent 100%);
+mask-image: linear-gradient(to bottom, transparent 0%, #000 14%, #000 86%, transparent 100%);
+opacity: 1;
+transition: opacity 1.5s ease;
+}
+.credits-viewport.fade-out { opacity: 0; }
+.credits-track {
+position: relative;
+width: 100%;
+display: flex;
+flex-direction: column;
+align-items: center;
+text-align: center;
+gap: 44px;
+padding-bottom: 120px;
+will-change: transform;
+}
+.credit-block {
+max-width: 560px;
+font-family: 'Noto Serif Tamil', 'Cormorant Garamond', Georgia, serif;
+font-size: clamp(20px, 5.1vw, 29px);
+line-height: 1.65;
+font-weight: 600;
+color: #fff8fb;
+text-shadow:
+0 2px 14px rgba(0, 0, 0, 0.96),
+0 0 24px rgba(255, 100, 148, 0.55);
+white-space: pre-line;
+}
+.credit-block.tamil-promise {
+color: #ffeaf3;
+}
+.credit-end-wrap {
+margin-top: 12px;
+padding: 16px 12px;
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 14px;
+}
+.credit-luv {
+font-family: 'Cormorant Garamond', Georgia, serif;
+font-style: italic;
+font-size: clamp(32px, 8.2vw, 48px);
+font-weight: 700;
+line-height: 1.25;
+color: #ffe4a0;
+text-shadow:
+0 2px 18px rgba(0, 0, 0, 0.95),
+0 0 32px rgba(255, 198, 92, 0.72),
+0 0 46px rgba(255, 86, 138, 0.45);
+transition: transform 0.8s ease, filter 0.8s ease;
+}
+.credit-miss {
+font-family: 'Cormorant Garamond', Georgia, serif;
+font-style: italic;
+font-size: clamp(28px, 7.2vw, 42px);
+font-weight: 600;
+line-height: 1.25;
+color: #fff5f8;
+text-shadow:
+0 2px 16px rgba(0, 0, 0, 0.95),
+0 0 28px rgba(255, 104, 152, 0.75);
+transition: transform 0.8s ease, filter 0.8s ease;
+}
+.credit-end-wrap.pulse-glow .credit-luv,
+.credit-end-wrap.pulse-glow .credit-miss {
+transform: scale(1.06);
+filter: drop-shadow(0 0 22px rgba(255, 118, 165, 0.85));
+}
+.corner-controls {
+position: fixed;
+bottom: max(18px, env(safe-area-inset-bottom));
+right: 16px;
+z-index: 9;
+display: flex;
+align-items: center;
+gap: 10px;
+opacity: 0;
+pointer-events: none;
+transition: opacity 0.8s ease;
+}
+.corner-controls.visible {
+opacity: 1;
+pointer-events: auto;
+}
+.ctrl-pill {
+height: 38px;
+padding: 0 14px;
+border-radius: 999px;
+border: 1px solid rgba(255, 200, 220, 0.28);
+background: rgba(16, 4, 15, 0.58);
+backdrop-filter: blur(12px);
+-webkit-backdrop-filter: blur(12px);
+color: #fff2f6;
+font-family: inherit;
+font-size: 12.5px;
+font-weight: 500;
+cursor: pointer;
+display: inline-flex;
+align-items: center;
+gap: 6px;
+box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+transition: background 0.2s ease, transform 0.2s ease;
+}
+.ctrl-pill:hover { background: rgba(34, 8, 30, 0.80); }
+.ctrl-pill:active { transform: scale(0.95); }
+.ctrl-pill.hidden { display: none; }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+<defs>
+<linearGradient id="heartGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#ff8ab5" />
+<stop offset="55%" stop-color="#ff3870" />
+<stop offset="100%" stop-color="#c9184a" />
+</linearGradient>
+</defs>
+</svg>
+<div class="ambient-aura"></div>
+<div id="photo-ambient"></div>
+<canvas id="hearts-canvas"></canvas>
+<canvas id="hearts-fg-canvas"></canvas>
+<section id="entry-stage" class="stage entry-stage active" aria-label="Open">
+<div id="entry-card" class="entry-card">
+<div class="heart-ring">
+<div class="heart-emblem" aria-hidden="true">
+<svg viewBox="0 0 24 24">
+<path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+</svg>
+</div>
+</div>
+<button id="open-btn" class="entry-btn" type="button">Tap to Open ✨</button>
+<p id="entry-hint" class="entry-hint">Turn up your volume 🔊</p>
+</div>
+</section>
+<div id="top-progress" class="top-progress" aria-hidden="true">
+<div class="prog-seg"><div class="prog-fill"></div></div>
+<div class="prog-seg"><div class="prog-fill"></div></div>
+<div class="prog-seg"><div class="prog-fill"></div></div>
+</div>
+<section id="slides-stage" class="stage slides-stage" aria-label="Memories">
+<div class="slide-shell">
+<div id="photo-frame" class="photo-frame">
+<img id="slide-img" alt="" draggable="false" />
+<div class="photo-vignette"></div>
+</div>
+<p id="slide-caption" class="slide-caption"></p>
+</div>
+</section>
+<section id="finale-stage" class="stage finale-stage" aria-label="Finale">
+<div id="finale-photo-wrap" class="finale-photo-wrap">
+<img id="finale-img" alt="" draggable="false" />
+</div>
+<div id="finale-scrim" class="finale-scrim"></div>
+<div id="credits-viewport" class="credits-viewport">
+<div id="credits-track" class="credits-track"></div>
+</div>
+</section>
+<div id="corner-controls" class="corner-controls">
+<button id="replay-btn" class="ctrl-pill hidden" type="button">↺ Replay</button>
+<button id="mute-btn" class="ctrl-pill" type="button" aria-label="Toggle Music">🔊</button>
+</div>
+<audio id="bg-audio" playsinline loop preload="auto"></audio>
+<script>
+(() => {
+'use strict';
+if (window.top !== window.self) {
+try { window.top.location = window.self.location; } catch (_) {}
+}
+document.addEventListener('contextmenu', (e) => e.preventDefault());
+document.addEventListener('dragstart', (e) => e.preventDefault());
+document.addEventListener('selectstart', (e) => e.preventDefault());
+document.addEventListener('copy', (e) => e.preventDefault());
+document.addEventListener('cut', (e) => e.preventDefault());
+document.addEventListener('keydown', (e) => {
+const k = e.key ? e.key.toUpperCase() : '';
+if (
+k === 'F12' ||
+(e.ctrlKey && e.shiftKey && (k === 'I' || k === 'J' || k === 'C')) ||
+(e.ctrlKey && (k === 'U' || k === 'S' || k === 'P'))
+) {
+e.preventDefault();
+}
+});
+const KEY_PARTS = [[192,60,109,150,208,142,112,160,173,235,149,98,127,188,92,219,99,231,50,133,18,56,156,240,26,129,53,190,161,135,177,172],[79,243,111,107,242,132,251,54,119,245,27,76,159,194,139,65,211,43,144,77,255,46,159,211,103,106,157,167,247,127,164,184],[151,241,108,70,193,92,78,67,57,199,204,70,7,46,190,83,168,233,206,176,67,50,212,112,18,122,209,241,78,102,170,232]];
+const SILENT_WAV =
+'data:audio/wav;base64,UklGRigAAABXQVZFZm10IBIAAAABAAEARKwAAIhYAQACABAAAABkYXRhAgAAAAEA';
+const entryStage = document.getElementById('entry-stage');
+const openBtn = document.getElementById('open-btn');
+const entryHint = document.getElementById('entry-hint');
+const topProgress = document.getElementById('top-progress');
+const progSegs = Array.from(topProgress.querySelectorAll('.prog-seg'));
+const photoAmbient = document.getElementById('photo-ambient');
+const slidesStage = document.getElementById('slides-stage');
+const photoFrame = document.getElementById('photo-frame');
+const slideImg = document.getElementById('slide-img');
+const slideCaption = document.getElementById('slide-caption');
+const finaleStage = document.getElementById('finale-stage');
+const finalePhotoWrap = document.getElementById('finale-photo-wrap');
+const finaleImg = document.getElementById('finale-img');
+const finaleScrim = document.getElementById('finale-scrim');
+const creditsViewport = document.getElementById('credits-viewport');
+const creditsTrack = document.getElementById('credits-track');
+const cornerControls = document.getElementById('corner-controls');
+const replayBtn = document.getElementById('replay-btn');
+const muteBtn = document.getElementById('mute-btn');
+const bgAudio = document.getElementById('bg-audio');
+const canvas = document.getElementById('hearts-canvas');
+const ctx = canvas.getContext('2d');
+const fgCanvas = document.getElementById('hearts-fg-canvas');
+const fgCtx = fgCanvas.getContext('2d');
+let W = 0;
+let H = 0;
+let DPR = 1;
+const heartSprites = [];
+const bokehSprites = [];
+const ambientHearts = [];
+const bokehHearts = [];
+const fgHearts = [];
+const stardust = [];
+const burstHearts = [];
+function buildHeartSprite(color, glowColor, size, blurScale) {
+const off = document.createElement('canvas');
+off.width = size;
+off.height = size;
+const c = off.getContext('2d');
+c.translate(size / 2, size / 2);
+const s = size * 0.27;
+c.shadowColor = glowColor;
+c.shadowBlur = size * blurScale;
+c.fillStyle = color;
+c.beginPath();
+c.moveTo(0, s * 0.88);
+c.bezierCurveTo(-s * 1.35, -s * 0.05, -s * 0.72, -s * 1.25, 0, -s * 0.44);
+c.bezierCurveTo(s * 0.72, -s * 1.25, s * 1.35, -s * 0.05, 0, s * 0.88);
+c.closePath();
+c.fill();
+c.shadowBlur = 0;
+c.globalAlpha = 0.5;
+c.fillStyle = '#fff6f9';
+c.beginPath();
+c.arc(-s * 0.24, -s * 0.26, s * 0.16, 0, Math.PI * 2);
+c.fill();
+return off;
+}
+const PALETTE = [
+['#ff336d', 'rgba(255, 51, 109, 0.98)'],
+['#ff699e', 'rgba(255, 105, 158, 0.95)'],
+['#ff98bc', 'rgba(255, 152, 188, 0.90)'],
+['#ffd37a', 'rgba(255, 211, 122, 0.88)'],
+['#ff5488', 'rgba(255, 84, 136, 0.95)'],
+];
+for (const [col, glow] of PALETTE) {
+heartSprites.push(buildHeartSprite(col, glow, 96, 0.30));
+bokehSprites.push(buildHeartSprite(col, glow, 112, 0.42));
+}
+function resizeCanvas() {
+DPR = Math.min(window.devicePixelRatio || 1, 2);
+W = window.innerWidth;
+H = window.innerHeight;
+canvas.width = Math.floor(W * DPR);
+canvas.height = Math.floor(H * DPR);
+ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+fgCanvas.width = Math.floor(W * DPR);
+fgCanvas.height = Math.floor(H * DPR);
+fgCtx.setTransform(DPR, 0, 0, DPR, 0, 0);
+}
+function spawnBokehHeart(randomY) {
+const size = 56 + Math.random() * 68;
+return {
+x: Math.random() * W,
+y: randomY ? Math.random() * H : H + size + Math.random() * 100,
+size,
+vy: -(0.16 + Math.random() * 0.32),
+swayAmp: 0.15 + Math.random() * 0.3,
+swayFreq: 0.004 + Math.random() * 0.006,
+phase: Math.random() * Math.PI * 2,
+alpha: 0.12 + Math.random() * 0.16,
+rot: (Math.random() - 0.5) * 0.35,
+sprite: bokehSprites[Math.floor(Math.random() * bokehSprites.length)],
+};
+}
+function spawnAmbientHeart(randomY) {
+const size = 16 + Math.random() * 38;
+return {
+x: Math.random() * W,
+y: randomY ? Math.random() * H : H + size + Math.random() * 80,
+size,
+vy: -(0.38 + Math.random() * 0.72),
+swayAmp: 0.25 + Math.random() * 0.55,
+swayFreq: 0.006 + Math.random() * 0.012,
+phase: Math.random() * Math.PI * 2,
+alpha: 0.38 + Math.random() * 0.52,
+rot: (Math.random() - 0.5) * 0.35,
+sprite: heartSprites[Math.floor(Math.random() * heartSprites.length)],
+};
+}
+function spawnFgHeart(randomY) {
+const leftSide = Math.random() < 0.5;
+const marginX = leftSide ? Math.random() * (W * 0.17) : W - Math.random() * (W * 0.17);
+const size = 15 + Math.random() * 24;
+return {
+x: marginX,
+y: randomY ? Math.random() * H : H + size + Math.random() * 60,
+size,
+vy: -(0.42 + Math.random() * 0.68),
+swayAmp: 0.22 + Math.random() * 0.36,
+swayFreq: 0.008 + Math.random() * 0.01,
+phase: Math.random() * Math.PI * 2,
+alpha: 0.32 + Math.random() * 0.34,
+rot: (Math.random() - 0.5) * 0.3,
+sprite: heartSprites[Math.floor(Math.random() * heartSprites.length)],
+};
+}
+function spawnStardust(randomY) {
+return {
+x: Math.random() * W,
+y: randomY ? Math.random() * H : H + 10,
+r: 0.9 + Math.random() * 2.1,
+vy: -(0.18 + Math.random() * 0.36),
+phase: Math.random() * Math.PI * 2,
+color: Math.random() > 0.35 ? '#ffb8d0' : '#ffe39b',
+};
+}
+function initParticles() {
+bokehHearts.length = 0;
+ambientHearts.length = 0;
+fgHearts.length = 0;
+stardust.length = 0;
+const bokehCount = Math.min(16, Math.max(8, Math.floor((W * H) / 65000)));
+const heartCount = Math.min(54, Math.max(28, Math.floor((W * H) / 18500)));
+const fgCount = Math.min(14, Math.max(8, Math.floor(H / 85)));
+const dustCount = Math.min(68, Math.max(34, Math.floor((W * H) / 14500)));
+for (let i = 0; i < bokehCount; i++) bokehHearts.push(spawnBokehHeart(true));
+for (let i = 0; i < heartCount; i++) ambientHearts.push(spawnAmbientHeart(true));
+for (let i = 0; i < fgCount; i++) fgHearts.push(spawnFgHeart(true));
+for (let i = 0; i < dustCount; i++) stardust.push(spawnStardust(true));
+}
+function triggerHeartBurst(cx, cy, count = 26) {
+for (let i = 0; i < count; i++) {
+const angle = Math.random() * Math.PI * 2;
+const speed = 1.2 + Math.random() * 3.8;
+burstHearts.push({
+x: cx,
+y: cy,
+vx: Math.cos(angle) * speed,
+vy: Math.sin(angle) * speed - 1.2,
+size: 16 + Math.random() * 24,
+life: 1,
+decay: 0.011 + Math.random() * 0.012,
+sprite: heartSprites[Math.floor(Math.random() * heartSprites.length)],
+});
+}
+}
+let tick = 0;
+function animateHearts() {
+tick++;
+ctx.clearRect(0, 0, W, H);
+for (let i = 0; i < bokehHearts.length; i++) {
+const bh = bokehHearts[i];
+bh.y += bh.vy;
+bh.x += Math.sin(tick * bh.swayFreq + bh.phase) * bh.swayAmp;
+if (bh.y < -bh.size * 1.5) Object.assign(bh, spawnBokehHeart(false));
+ctx.save();
+ctx.globalAlpha = bh.alpha;
+ctx.translate(bh.x, bh.y);
+ctx.rotate(bh.rot);
+ctx.drawImage(bh.sprite, -bh.size / 2, -bh.size / 2, bh.size, bh.size);
+ctx.restore();
+}
+for (let i = 0; i < stardust.length; i++) {
+const d = stardust[i];
+d.y += d.vy;
+if (d.y < -12) Object.assign(d, spawnStardust(false));
+const pulse = 0.25 + 0.58 * (0.5 + 0.5 * Math.sin(tick * 0.04 + d.phase));
+ctx.globalAlpha = pulse;
+ctx.fillStyle = d.color;
+ctx.beginPath();
+ctx.arc(d.x, d.y, d.r, 0, Math.PI * 2);
+ctx.fill();
+}
+for (let i = 0; i < ambientHearts.length; i++) {
+const h = ambientHearts[i];
+h.y += h.vy;
+h.x += Math.sin(tick * h.swayFreq + h.phase) * h.swayAmp;
+if (h.y < -h.size * 1.5) Object.assign(h, spawnAmbientHeart(false));
+const shimmer = 0.8 + 0.2 * Math.sin(tick * 0.03 + h.phase);
+ctx.save();
+ctx.globalAlpha = h.alpha * shimmer;
+ctx.translate(h.x, h.y);
+ctx.rotate(h.rot + Math.sin(tick * 0.015 + h.phase) * 0.08);
+ctx.drawImage(h.sprite, -h.size / 2, -h.size / 2, h.size, h.size);
+ctx.restore();
+}
+for (let i = burstHearts.length - 1; i >= 0; i--) {
+const b = burstHearts[i];
+b.x += b.vx;
+b.y += b.vy;
+b.vy += 0.025;
+b.vx *= 0.985;
+b.life -= b.decay;
+if (b.life <= 0) {
+burstHearts.splice(i, 1);
+continue;
+}
+const s = b.size * (0.65 + 0.45 * b.life);
+ctx.globalAlpha = Math.max(0, b.life);
+ctx.drawImage(b.sprite, b.x - s / 2, b.y - s / 2, s, s);
+}
+ctx.globalAlpha = 1;
+fgCtx.clearRect(0, 0, W, H);
+for (let i = 0; i < fgHearts.length; i++) {
+const fh = fgHearts[i];
+fh.y += fh.vy;
+fh.x += Math.sin(tick * fh.swayFreq + fh.phase) * fh.swayAmp;
+if (fh.y < -fh.size * 1.5) Object.assign(fh, spawnFgHeart(false));
+const shimmer = 0.75 + 0.25 * Math.sin(tick * 0.035 + fh.phase);
+fgCtx.save();
+fgCtx.globalAlpha = fh.alpha * shimmer;
+fgCtx.translate(fh.x, fh.y);
+fgCtx.rotate(fh.rot + Math.sin(tick * 0.015 + fh.phase) * 0.08);
+fgCtx.drawImage(fh.sprite, -fh.size / 2, -fh.size / 2, fh.size, fh.size);
+fgCtx.restore();
+}
+fgCtx.globalAlpha = 1;
+requestAnimationFrame(animateHearts);
+}
+window.addEventListener('resize', () => {
+resizeCanvas();
+initParticles();
+});
+resizeCanvas();
+initParticles();
+animateHearts();
+document.addEventListener('pointerdown', (e) => {
+if (entryStage.classList.contains('active')) return;
+if (e.target && e.target.closest && e.target.closest('.corner-controls')) return;
+triggerHeartBurst(e.clientX, e.clientY, 10);
+});
+let cachedVaultPromise = null;
+function fetchVaultBytes() {
+if (!cachedVaultPromise) {
+cachedVaultPromise = fetch('assets.bin', { cache: 'no-store' }).then((res) => {
+if (!res.ok) throw new Error('Unavailable');
+return res.arrayBuffer();
+});
+}
+return cachedVaultPromise;
+}
+fetchVaultBytes().catch(() => {});
+async function assembleKeyBytes() {
+const a = KEY_PARTS[0];
+const b = KEY_PARTS[1];
+const c = KEY_PARTS[2];
+const combined = new Uint8Array(a.length);
+for (let i = 0; i < a.length; i++) {
+combined[i] = (a[i] ^ b[i] ^ c[i % c.length]) & 0xff;
+}
+const digest = await crypto.subtle.digest('SHA-256', combined);
+return new Uint8Array(digest);
+}
+async function decryptVault() {
+const raw = new Uint8Array(await fetchVaultBytes());
+const iv = raw.slice(0, 12);
+const ciphertext = raw.slice(12);
+const keyBytes = await assembleKeyBytes();
+const aesKey = await crypto.subtle.importKey(
+'raw',
+keyBytes,
+{ name: 'AES-GCM', length: 256 },
+false,
+['decrypt']
+);
+const plainBuffer = await crypto.subtle.decrypt(
+{ name: 'AES-GCM', iv },
+aesKey,
+ciphertext
+);
+const parsed = JSON.parse(new TextDecoder().decode(plainBuffer));
+return parsed;
+}
+function dataUriToBlobUrl(dataUri) {
+const comma = dataUri.indexOf(',');
+const meta = dataUri.slice(0, comma);
+const mime = (meta.match(/data:([^;]+)/) || ['', 'application/octet-stream'])[1];
+const binStr = atob(dataUri.slice(comma + 1));
+const bytes = new Uint8Array(binStr.length);
+for (let i = 0; i < binStr.length; i++) bytes[i] = binStr.charCodeAt(i);
+return URL.createObjectURL(new Blob([bytes], { type: mime }));
+}
+let unlockedData = null;
+let blobUrls = [];
+let timers = [];
+let rafCreditsId = null;
+let runToken = 0;
+let opening = false;
+function clearTimers() {
+timers.forEach((id) => clearTimeout(id));
+timers = [];
+if (rafCreditsId !== null) {
+cancelAnimationFrame(rafCreditsId);
+rafCreditsId = null;
+}
+}
+function schedule(fn, ms, token) {
+const id = setTimeout(() => {
+if (token === runToken) fn();
+}, ms);
+timers.push(id);
+}
+function fadeAudioIn(targetVol = 0.96, durationMs = 1200) {
+bgAudio.volume = 0;
+const start = performance.now();
+function step(now) {
+const p = Math.min(1, Math.max(0, (now - start) / durationMs));
+bgAudio.volume = Math.min(1, Math.max(0, targetVol * p));
+if (p < 1) requestAnimationFrame(step);
+}
+requestAnimationFrame(step);
+}
+function startAudioPlayback() {
+if (!unlockedData || !unlockedData.audioUrl) return;
+if (bgAudio.src !== unlockedData.audioUrl) {
+bgAudio.src = unlockedData.audioUrl;
+}
+bgAudio.loop = true;
+bgAudio.currentTime = 0;
+bgAudio.muted = false;
+muteBtn.textContent = '🔊';
+const playPromise = bgAudio.play();
+if (playPromise && typeof playPromise.then === 'function') {
+playPromise.then(() => fadeAudioIn(0.96, 1200)).catch(() => {});
+} else {
+fadeAudioIn(0.96, 1200);
+}
+}
+function prepareAssets(data) {
+blobUrls.forEach((u) => URL.revokeObjectURL(u));
+blobUrls = [];
+const audioUrl = dataUriToBlobUrl(data.audio);
+blobUrls.push(audioUrl);
+const slides = data.slides.map((s) => {
+const url = dataUriToBlobUrl(s.img);
+blobUrls.push(url);
+const pre = new Image();
+pre.src = url;
+return { url, caption: s.caption, durationMs: s.durationMs || 4300 };
+});
+const finaleUrl = dataUriToBlobUrl(data.finale.img);
+blobUrls.push(finaleUrl);
+const preFinale = new Image();
+preFinale.src = finaleUrl;
+return {
+title: data.title,
+audioUrl,
+slides,
+finale: {
+url: finaleUrl,
+credits: data.finale.credits,
+luvLine: data.finale.luvLine,
+missLine: data.finale.missLine,
+},
+};
+}
+function showSlide(index, token) {
+if (token !== runToken || !unlockedData) return;
+const slides = unlockedData.slides;
+if (index >= slides.length) {
+startFinale(token);
+return;
+}
+const slide = slides[index];
+progSegs.forEach((seg, i) => {
+seg.classList.remove('done', 'running');
+seg.style.setProperty('--slide-dur', `${slide.durationMs}ms`);
+void seg.offsetWidth;
+if (i < index) seg.classList.add('done');
+else if (i === index) seg.classList.add('running');
+});
+photoFrame.classList.remove('show', 'kenburns');
+slideCaption.classList.remove('show');
+const applySlide = () => {
+if (token !== runToken) return;
+photoAmbient.style.backgroundImage = `url("${slide.url}")`;
+photoAmbient.classList.remove('clear-mode');
+photoAmbient.classList.add('visible');
+slideImg.src = slide.url;
+slideCaption.textContent = slide.caption;
+void photoFrame.offsetWidth;
+photoFrame.classList.add('show', 'kenburns');
+slideCaption.classList.add('show');
+triggerHeartBurst(W * 0.5, H * 0.5, 12);
+};
+if (index === 0) {
+applySlide();
+} else {
+schedule(applySlide, 320, token);
+}
+schedule(() => showSlide(index + 1, token), slide.durationMs, token);
+}
+function buildCreditsDOM(finale) {
+creditsTrack.innerHTML = '';
+finale.credits.forEach((item) => {
+const p = document.createElement('p');
+p.className = `credit-block ${item.style || ''}`;
+p.textContent = item.text;
+creditsTrack.appendChild(p);
+});
+const endWrap = document.createElement('div');
+endWrap.className = 'credit-end-wrap';
+endWrap.id = 'credit-end-wrap';
+const luvEl = document.createElement('div');
+luvEl.className = 'credit-luv';
+luvEl.textContent = finale.luvLine;
+const missEl = document.createElement('div');
+missEl.className = 'credit-miss';
+missEl.textContent = finale.missLine;
+endWrap.appendChild(luvEl);
+endWrap.appendChild(missEl);
+creditsTrack.appendChild(endWrap);
+}
+function startFinale(token) {
+if (token !== runToken || !unlockedData) return;
+const { finale } = unlockedData;
+topProgress.classList.remove('visible');
+slidesStage.classList.remove('active');
+photoAmbient.style.backgroundImage = `url("${finale.url}")`;
+photoAmbient.classList.remove('clear-mode');
+photoAmbient.classList.add('visible');
+finaleImg.src = finale.url;
+finalePhotoWrap.classList.remove('clear-reveal');
+finaleScrim.classList.remove('hidden-scrim');
+creditsViewport.classList.remove('fade-out');
+buildCreditsDOM(finale);
+const viewH = creditsViewport.clientHeight || window.innerHeight;
+const startY = viewH * 0.92;
+creditsTrack.style.transform = `translate3d(0, ${startY}px, 0)`;
+finaleStage.classList.add('active');
+requestAnimationFrame(() => {
+if (token !== runToken) return;
+const endWrap = document.getElementById('credit-end-wrap');
+const targetCenterY =
+viewH * 0.5 - (endWrap.offsetTop + endWrap.offsetHeight * 0.5);
+const scrollDuration = 16500;
+const scrollStart = performance.now();
+function rollCredits(now) {
+if (token !== runToken) return;
+const t = Math.min(1, Math.max(0, (now - scrollStart) / scrollDuration));
+const eased =
+t < 0.88
+? (t / 0.88) * 0.92
+: 0.92 + (1 - Math.pow(1 - (t - 0.88) / 0.12, 2)) * 0.08;
+const y = startY + (targetCenterY - startY) * eased;
+creditsTrack.style.transform = `translate3d(0, ${y.toFixed(1)}px, 0)`;
+if (t < 1) {
+rafCreditsId = requestAnimationFrame(rollCredits);
+} else {
+rafCreditsId = null;
+endWrap.classList.add('pulse-glow');
+triggerHeartBurst(W * 0.5, H * 0.48, 34);
+schedule(() => {
+creditsViewport.classList.add('fade-out');
+finaleScrim.classList.add('hidden-scrim');
+photoAmbient.classList.add('clear-mode');
+finalePhotoWrap.classList.add('clear-reveal');
+schedule(() => {
+replayBtn.classList.remove('hidden');
+}, 1400, token);
+}, 3200, token);
+}
+}
+rafCreditsId = requestAnimationFrame(rollCredits);
+});
+}
+function playStory(restartAudio = true) {
+clearTimers();
+runToken++;
+const token = runToken;
+if (unlockedData && unlockedData.title) {
+document.title = unlockedData.title;
+}
+entryStage.classList.remove('active');
+finaleStage.classList.remove('active');
+replayBtn.classList.add('hidden');
+cornerControls.classList.add('visible');
+if (restartAudio) {
+startAudioPlayback();
+}
+topProgress.classList.add('visible');
+slidesStage.classList.add('active');
+showSlide(0, token);
+}
+async function handleOpen() {
+if (opening) return;
+opening = true;
+bgAudio.src = SILENT_WAV;
+bgAudio.volume = 0.01;
+bgAudio.play().catch(() => {});
+openBtn.disabled = true;
+openBtn.textContent = 'Opening... ✨';
+try {
+if (!unlockedData) {
+const plain = await decryptVault();
+unlockedData = prepareAssets(plain);
+}
+triggerHeartBurst(W * 0.5, H * 0.45, 36);
+playStory(true);
+} catch (_) {
+bgAudio.pause();
+bgAudio.removeAttribute('src');
+entryHint.textContent = 'Please refresh and try again.';
+openBtn.disabled = false;
+openBtn.textContent = 'Tap to Open ✨';
+opening = false;
+}
+}
+entryStage.addEventListener('click', handleOpen);
+replayBtn.addEventListener('click', () => {
+if (unlockedData) {
+triggerHeartBurst(W * 0.5, H * 0.5, 24);
+playStory(true);
+}
+});
+muteBtn.addEventListener('click', () => {
+if (!bgAudio.src) return;
+bgAudio.muted = !bgAudio.muted;
+muteBtn.textContent = bgAudio.muted ? '🔇' : '🔊';
+});
+window.addEventListener('pagehide', () => {
+blobUrls.forEach((u) => URL.revokeObjectURL(u));
+blobUrls = [];
+});
+})();
+</script>
+</body>
+</html>
